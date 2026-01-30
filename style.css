@@ -1,0 +1,131 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* page background */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f8;
+  color: #222;
+}
+
+/* center section */
+.section-center {
+  width: 90vw;
+  max-width: 500px;
+  margin: 5rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+/* title */
+.grocery-form h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #063251;
+}
+
+/* alert message */
+.alert {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* input + button container */
+.form-control {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* input field */
+#grocery {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 75%;
+}
+
+/* submit button */
+.submit-btn {
+  background: #49a6e9;
+  border: none;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #2d87c8;
+}
+
+/* grocery container */
+.grocery-container {
+  margin-top: 2rem;
+  /*display: none; /* shown by JS later */
+}
+
+/* list */
+.grocery-list {
+  margin-bottom: 1rem;
+}
+
+/* single item */
+.grocery-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* item text */
+.title {
+  margin-bottom: 0;
+}
+
+/* buttons container */
+.btn-container button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  font-size: 1rem;
+}
+
+/* edit button */
+.edit-btn {
+  color: green;
+}
+
+.edit-btn:hover {
+  color: darkgreen;
+}
+
+/* delete button */
+.delete-btn {
+  color: red;
+}
+
+.delete-btn:hover {
+  color: darkred;
+}
+
+/* clear button */
+.clear-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: red;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.clear-btn:hover {
+  text-decoration: underline;
+}
